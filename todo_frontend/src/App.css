@@ -1,0 +1,226 @@
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Auth pages */
+.auth-container {
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-container h2 {
+  margin-bottom: 20px;
+  color: #ffbb33;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  border: none;
+  background-color: #333;
+  color: white;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 7px;
+  border: none;
+  background-color: #ffbb33;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-container button:hover {
+  background-color: #ffaa00;
+}
+
+.auth-container p {
+  margin-top: 15px;
+}
+
+/* Home page */
+.logout-btn {
+  align-self: flex-end;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  border: none;
+  background-color: #ff4444;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #cc0000;
+}
+
+.profile-section {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.profile-section h3 {
+  margin-bottom: 15px;
+  color: #ffbb33;
+}
+
+.profile-section form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.profile-section input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 7px;
+  border: none;
+  background-color: #333;
+  color: white;
+}
+
+.profile-section button {
+  padding: 10px;
+  border-radius: 7px;
+  border: none;
+  background-color: #ffbb33;
+  color: black;
+  cursor: pointer;
+}
+
+.profile-section button:hover {
+  background-color: #ffaa00;
+}
+
+/* Todo section */
+.create-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+input[type='text'] {
+  flex: 1;
+  padding: 15px;
+  margin: 5px 0;
+  border-radius: 7px;
+  background-color: #333;
+  color: white;
+  border: none;
+  min-width: 300px;
+}
+
+button.add-btn {
+  padding: 15px;
+  margin-left: 10px;
+  border-radius: 7px;
+  color: white;
+  background-color: blueviolet;
+  border: none;
+  cursor: pointer;
+  min-width: 80px;
+}
+
+button.add-btn:hover {
+  background-color: rgb(84, 19, 146);
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f1f1f;
+  color: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.task .checkbox {
+  display: flex;
+  align-items: center;
+}
+
+.task .icon {
+  cursor: pointer;
+  font-size: 20px;
+  color: blueviolet;
+  margin-left: 10px;
+}
+
+.task p {
+  margin-left: 10px;
+}
+
+.through {
+  text-decoration: line-through;
+}
+
+.normal {
+  text-decoration: none;
+}
+
+/* Media Query for smaller screens */
+@media screen and (max-width: 600px) {
+  .create-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  button.add-btn {
+    margin-top: 10px;
+    height: 30px;
+    min-width: 100%;
+    padding: 10px;
+  }
+
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-section {
+    width: 95%;
+  }
+
+  .auth-container {
+    width: 95%;
+  }
+}
